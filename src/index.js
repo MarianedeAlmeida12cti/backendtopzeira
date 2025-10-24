@@ -1,8 +1,9 @@
 import express from "express"
+import cors from "cors"
 import {people} from "./people.js"
 
 const app = express()
-import cors from "cors"
+
 const port = 3333
 
 app.use(cors())
